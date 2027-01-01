@@ -25,9 +25,9 @@ The notebook prioritizes recall when evaluating outcomes, since missed certifica
 
 ## Dataset
 
-The notebook expects a file named EasyVisa.csv. The dataset is not included in this repository. Obtain it from a source that permits your use, then place it alongside the notebook.
+The notebook expects a file named `EasyVisa.csv`. The dataset is not included in this repository. Obtain it from a source that permits your use, then place it alongside the notebook.
 
-The notebook currently loads /content/EasyVisa.csv, a Google Colab path. For a local run, update that cell to:
+The notebook currently loads `/content/EasyVisa.csv`, a Google Colab path. For a local run, update that cell to:
 
 ```python
 data = pd.read_csv("EasyVisa.csv")
@@ -36,19 +36,20 @@ data = pd.read_csv("EasyVisa.csv")
 ## Run the notebook
 
 1. Install Python and Jupyter, or open the notebook in Google Colab.
-2. Install the notebook dependencies if needed:
+2. Install the project dependencies:
 
    ```bash
-   pip install numpy pandas seaborn matplotlib scikit-learn
+   pip install -r requirements.txt
    ```
 
-3. Place EasyVisa.csv where the notebook expects it, or update the CSV path as described above.
-4. Open Visa_Approval_Prediction_System.ipynb and run the cells from top to bottom.
+3. Place `EasyVisa.csv` where the notebook expects it, or update the CSV path as described above.
+4. Open `Visa_Approval_Prediction_System.ipynb` and run the cells from top to bottom.
 
 ## Files
 
-- Visa_Approval_Prediction_System.ipynb — data exploration, preprocessing, model training, and evaluation
-- README.md — project overview, results, and run instructions
+- `Visa_Approval_Prediction_System.ipynb` — data exploration, preprocessing, model training, and evaluation
+- `requirements.txt` — Python and Jupyter dependencies
+- `README.md` — project overview, results, and run instructions
 
 ## Tools
 
