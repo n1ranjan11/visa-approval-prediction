@@ -25,7 +25,7 @@ The notebook prioritizes recall when evaluating outcomes, since missed certifica
 
 ## Dataset
 
-The notebook expects a file named `EasyVisa.csv`. The dataset is not included in this repository. Obtain it from a source that permits your use, then place it alongside the notebook.
+Download `EasyVisa.csv` from the [EasyVisa Kaggle dataset](https://www.kaggle.com/datasets/moro23/easyvisa-dataset) and place it alongside the notebook. The dataset is not included in this repository.
 
 The notebook currently loads `/content/EasyVisa.csv`, a Google Colab path. For a local run, update that cell to:
 
